@@ -24,7 +24,7 @@ Computational materials science, first-principles calculations, and data-driven 
 
 | Project | Research Focus |
 |---|---|
-| Atomistic Investigation of BCC Iron | LAMMPS, vacancy formation energy, interstitial defects |
+| Atomistic Investigation of BCC Iron(https://github.com/ay23-byte/Atomistic-Investigation-of-BCC-Iron) | LAMMPS, vacancy formation energy, interstitial defects |
 | [Quantum Materials Discovery](https://github.com/ay23-byte/Quantum_materials_assited_machine_learning) | Machine learning and DFT band-gap prediction |
 | [Quantum Spin Chain](https://github.com/ay23-byte/Quantum_spin_chain) | Transverse-field Ising model and exact diagonalization |
 | [Quantum Superconductivity](https://github.com/ay23-byte/Quantum_superconductivity) | Exploratory Bogoliubov–de Gennes simulations |
